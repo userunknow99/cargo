@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Best Speed Cargo — Fast. Reliable. Global.</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- PAGE LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">BSC</div>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-mark">BSC</span>
+        <span class="logo-text">Best Speed Cargo</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/0566348840" target="_blank" class="nav-cta">
+        <span>WhatsApp</span>
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.858L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.727.977.994-3.634-.235-.374A9.818 9.818 0 1112 21.818z"/></svg>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#services" class="mobile-link">Services</a></li>
+        <li><a href="#why-us" class="mobile-link">Why Us</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/0566348840" target="_blank" class="mobile-wa">Open WhatsApp</a>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">Worldwide Logistics</div>
+      <h1 class="hero-title">
+        <span class="line reveal-clip">Fast.</span>
+        <span class="line reveal-clip delay-1">Reliable.</span>
+        <span class="line reveal-clip delay-2 accent-line">Global Cargo</span>
+        <span class="line reveal-clip delay-3 accent-line">Solutions.</span>
+      </h1>
+      <p class="hero-sub reveal-up delay-4">
+        Best Speed Cargo delivers your goods safely, anywhere in the world.
+      </p>
+      <div class="hero-actions reveal-up delay-5">
+        <a href="https://wa.me/0566348840" target="_blank" class="btn-primary">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.858L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.727.977.994-3.634-.235-.374A9.818 9.818 0 1112 21.818z"/></svg>
+          Contact on WhatsApp
+        </a>
+        <a href="#services" class="btn-ghost">Explore Services</a>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"><span></span></div>
+    </div>
+
+    <!-- Hero Floating Stats -->
+    <div class="hero-stats reveal-up delay-5">
+      <div class="stat-item">
+        <strong>15+</strong>
+        <span>Years Active</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <strong>50+</strong>
+        <span>Countries</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <strong>10K+</strong>
+        <span>Deliveries</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Export Services</span><span class="dot">●</span>
+      <span>Loading &amp; Unloading</span><span class="dot">●</span>
+      <span>Storage Solutions</span><span class="dot">●</span>
+      <span>Welding Services</span><span class="dot">●</span>
+      <span>Global Freight</span><span class="dot">●</span>
+      <span>Customs Clearance</span><span class="dot">●</span>
+      <span>Warehouse Logistics</span><span class="dot">●</span>
+      <span>Industrial Support</span><span class="dot">●</span>
+      <span>Export Services</span><span class="dot">●</span>
+      <span>Loading &amp; Unloading</span><span class="dot">●</span>
+      <span>Storage Solutions</span><span class="dot">●</span>
+      <span>Welding Services</span><span class="dot">●</span>
+      <span>Global Freight</span><span class="dot">●</span>
+      <span>Customs Clearance</span><span class="dot">●</span>
+      <span>Warehouse Logistics</span><span class="dot">●</span>
+      <span>Industrial Support</span><span class="dot">●</span>
+    </div>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-wrap">
+            <div class="about-bg-shape"></div>
+            <div class="about-card-stack">
+              <div class="acard acard-1">
+                <div class="acard-icon">📦</div>
+                <div>Cargo Secured</div>
+              </div>
+              <div class="acard acard-2">
+                <div class="acard-icon">🌍</div>
+                <div>Global Network</div>
+              </div>
+              <div class="acard acard-3">
+                <div class="acard-icon">⚡</div>
+                <div>Express Delivery</div>
+              </div>
+            </div>
+            <div class="about-img-box">
+              <div class="about-img-inner">
+                <div class="container-art">
+                  <div class="c-row">
+                    <div class="c-box" style="--c:#87A646"></div>
+                    <div class="c-box" style="--c:#535925"></div>
+                    <div class="c-box" style="--c:#8C613B"></div>
+                    <div class="c-box" style="--c:#402718"></div>
+                  </div>
+                  <div class="c-row">
+                    <div class="c-box" style="--c:#402718"></div>
+                    <div class="c-box" style="--c:#87A646"></div>
+                    <div class="c-box" style="--c:#33732C"></div>
+                    <div class="c-box" style="--c:#8C613B"></div>
+                  </div>
+                  <div class="c-row">
+                    <div class="c-box" style="--c:#535925"></div>
+                    <div class="c-box" style="--c:#402718"></div>
+                    <div class="c-box" style="--c:#87A646"></div>
+                    <div class="c-box" style="--c:#33732C"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-text">
+          <div class="section-tag scroll-reveal">Our Story</div>
+          <h2 class="section-title scroll-reveal">
+            Built on Trust.<br />
+            <em>Driven by Speed.</em>
+          </h2>
+          <p class="about-body scroll-reveal">
+            Best Speed Cargo was founded with a single mission: to redefine how cargo moves across the world. We combine decades of logistics expertise with modern technology and a relentless commitment to reliability.
+          </p>
+          <p class="about-body scroll-reveal">
+            From local warehousing to international freight, every shipment we handle is treated with the precision and care it deserves. Our team operates around the clock, ensuring your goods arrive safely, on time, every time.
+          </p>
+          <div class="about-pillars scroll-reveal">
+            <div class="pillar">
+              <div class="pillar-icon">🔒</div>
+              <span>Trusted Security</span>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">⚡</div>
+              <span>Express Speed</span>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon">🌐</div>
+              <span>Global Reach</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag scroll-reveal">What We Do</div>
+        <h2 class="section-title scroll-reveal">Our <em>Services</em></h2>
+        <p class="section-sub scroll-reveal">End-to-end logistics solutions engineered for precision, speed, and global scale.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card scroll-reveal" data-index="0">
+          <div class="card-glow"></div>
+          <div class="card-number">01</div>
+          <div class="card-icon-wrap">
+            <div class="card-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="4" y="20" width="56" height="32" rx="3" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M4 28H60" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="16" cy="58" r="4" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="48" cy="58" r="4" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M24 12L32 4L40 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M32 4V20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Export Services</h3>
+          <p>International shipping with end-to-end customs clearance, documentation, and freight forwarding to over 50 countries worldwide.</p>
+          <ul class="card-features">
+            <li>Customs Clearance</li>
+            <li>International Freight</li>
+            <li>Documentation Handling</li>
+          </ul>
+          <div class="card-arrow">→</div>
+        </div>
+
+        <div class="service-card scroll-reveal" data-index="1">
+          <div class="card-glow"></div>
+          <div class="card-number">02</div>
+          <div class="card-icon-wrap">
+            <div class="card-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 52V28L32 16L56 28V52" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M24 52V36H40V52" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M32 16V52" stroke="currentColor" stroke-width="2" stroke-dasharray="3 3"/>
+                <path d="M20 42L16 38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M44 42L48 38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Loading &amp; Unloading</h3>
+          <p>Professional warehouse logistics teams ensuring safe, efficient loading and unloading operations with zero damage guarantee.</p>
+          <ul class="card-features">
+            <li>Heavy Equipment Handling</li>
+            <li>Warehouse Operations</li>
+            <li>Damage-Free Guarantee</li>
+          </ul>
+          <div class="card-arrow">→</div>
+        </div>
+
+        <div class="service-card scroll-reveal" data-index="2">
+          <div class="card-glow"></div>
+          <div class="card-number">03</div>
+          <div class="card-icon-wrap">
+            <div class="card-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect x="6" y="18" width="52" height="36" rx="2" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M6 26H58" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M6 34H58" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M6 42H58" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M20 18V10H44V18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <rect x="14" y="28" width="8" height="6" rx="1" fill="currentColor" opacity="0.4"/>
+                <rect x="28" y="36" width="8" height="6" rx="1" fill="currentColor" opacity="0.4"/>
+                <rect x="42" y="28" width="8" height="6" rx="1" fill="currentColor" opacity="0.4"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Storage Solutions</h3>
+          <p>Secure, climate-controlled cargo storage facilities with 24/7 monitoring, flexible terms, and real-time inventory tracking.</p>
+          <ul class="card-features">
+            <li>Climate Controlled</li>
+            <li>24/7 Surveillance</li>
+            <li>Real-Time Tracking</li>
+          </ul>
+          <div class="card-arrow">→</div>
+        </div>
+
+        <div class="service-card scroll-reveal" data-index="3">
+          <div class="card-glow"></div>
+          <div class="card-number">04</div>
+          <div class="card-icon-wrap">
+            <div class="card-icon">
+              <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 52L20 36L32 44L44 28L52 40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <circle cx="20" cy="20" r="8" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M20 16V20L23 23" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M34 18H52" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M34 24H46" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Welding Services</h3>
+          <p>Industrial cargo support and structural repair services for containers, equipment, and freight infrastructure by certified welding professionals.</p>
+          <ul class="card-features">
+            <li>Container Repair</li>
+            <li>Structural Welding</li>
+            <li>Certified Professionals</li>
+          </ul>
+          <div class="card-arrow">→</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why-us">
+    <div class="why-parallax-bg" id="parallaxBg"></div>
+    <div class="why-overlay"></div>
+    <div class="container">
+      <div class="section-header light">
+        <div class="section-tag scroll-reveal">Why Best Speed Cargo</div>
+        <h2 class="section-title scroll-reveal">Numbers That <em>Speak</em></h2>
+      </div>
+      <div class="counters-grid">
+        <div class="counter-card scroll-reveal">
+          <div class="counter-num" data-target="15">0</div>
+          <div class="counter-plus">+</div>
+          <div class="counter-label">Years of Experience</div>
+        </div>
+        <div class="counter-card scroll-reveal">
+          <div class="counter-num" data-target="50">0</div>
+          <div class="counter-plus">+</div>
+          <div class="counter-label">Countries Served</div>
+        </div>
+        <div class="counter-card scroll-reveal">
+          <div class="counter-num" data-target="10000">0</div>
+          <div class="counter-plus">+</div>
+          <div class="counter-label">Deliveries Completed</div>
+        </div>
+        <div class="counter-card scroll-reveal">
+          <div class="counter-num" data-target="99">0</div>
+          <div class="counter-plus">%</div>
+          <div class="counter-label">Satisfaction Rate</div>
+        </div>
+      </div>
+
+      <div class="why-features">
+        <div class="why-feat scroll-reveal">
+          <div class="why-feat-icon">🛡️</div>
+          <div class="why-feat-text">
+            <h4>Full Insurance Coverage</h4>
+            <p>Every shipment is insured end-to-end with comprehensive cargo protection.</p>
+          </div>
+        </div>
+        <div class="why-feat scroll-reveal">
+          <div class="why-feat-icon">📡</div>
+          <div class="why-feat-text">
+            <h4>Real-Time Tracking</h4>
+            <p>Monitor your cargo live with our advanced GPS and tracking dashboard.</p>
+          </div>
+        </div>
+        <div class="why-feat scroll-reveal">
+          <div class="why-feat-icon">🤝</div>
+          <div class="why-feat-text">
+            <h4>Dedicated Support</h4>
+            <p>Personal account managers available 24/7 for every client and shipment.</p>
+          </div>
+        </div>
+        <div class="why-feat scroll-reveal">
+          <div class="why-feat-icon">⚡</div>
+          <div class="why-feat-text">
+            <h4>Express Processing</h4>
+            <p>Fast customs and documentation processing to minimize delays globally.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CINEMATIC VISUAL SECTION -->
+  <section id="cinematic">
+    <div class="cin-bg" id="cinBg"></div>
+    <div class="cin-overlay"></div>
+    <div class="cin-content">
+      <div class="cin-tag scroll-reveal">Our Promise</div>
+      <h2 class="cin-title scroll-reveal">
+        Every Package.<br />
+        <em>Every Mile.</em><br />
+        Every Time.
+      </h2>
+      <p class="cin-sub scroll-reveal">
+        From the first mile to the last, we treat your cargo like it's our own. No exceptions.
+      </p>
+      <a href="https://wa.me/0566348840" target="_blank" class="btn-primary scroll-reveal">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.858L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.727.977.994-3.634-.235-.374A9.818 9.818 0 1112 21.818z"/></svg>
+        Start a Conversation
+      </a>
+    </div>
+
+    <!-- Animated Container Grid -->
+    <div class="cin-containers" aria-hidden="true">
+      <div class="cin-col">
+        <div class="cin-block" style="--h:120px;--c:#87A646;--d:0s"></div>
+        <div class="cin-block" style="--h:80px;--c:#535925;--d:.3s"></div>
+        <div class="cin-block" style="--h:160px;--c:#8C613B;--d:.6s"></div>
+        <div class="cin-block" style="--h:100px;--c:#33732C;--d:.9s"></div>
+        <div class="cin-block" style="--h:140px;--c:#402718;--d:1.2s"></div>
+      </div>
+      <div class="cin-col">
+        <div class="cin-block" style="--h:100px;--c:#33732C;--d:.2s"></div>
+        <div class="cin-block" style="--h:140px;--c:#402718;--d:.5s"></div>
+        <div class="cin-block" style="--h:90px;--c:#87A646;--d:.8s"></div>
+        <div class="cin-block" style="--h:120px;--c:#535925;--d:1.1s"></div>
+        <div class="cin-block" style="--h:180px;--c:#8C613B;--d:1.4s"></div>
+      </div>
+      <div class="cin-col">
+        <div class="cin-block" style="--h:160px;--c:#8C613B;--d:.4s"></div>
+        <div class="cin-block" style="--h:80px;--c:#87A646;--d:.7s"></div>
+        <div class="cin-block" style="--h:130px;--c:#402718;--d:1s"></div>
+        <div class="cin-block" style="--h:100px;--c:#33732C;--d:1.3s"></div>
+        <div class="cin-block" style="--h:150px;--c:#535925;--d:1.6s"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="section-tag scroll-reveal">Get In Touch</div>
+          <h2 class="section-title scroll-reveal">Let's Move <em>Together</em></h2>
+          <p class="contact-intro scroll-reveal">
+            Ready to ship? Have a question? Our team is one message away — available 24/7 to handle your cargo needs.
+          </p>
+          <a href="https://wa.me/0566348840" target="_blank" class="wa-cta-big scroll-reveal">
+            <div class="wa-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.858L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.727.977.994-3.634-.235-.374A9.818 9.818 0 1112 21.818z"/></svg>
+            </div>
+            <div class="wa-label">
+              <strong>Chat on WhatsApp</strong>
+              <span>+05 663 48840 · Instant Reply</span>
+            </div>
+            <div class="wa-arrow">↗</div>
+          </a>
+
+          <div class="contact-details scroll-reveal">
+            <div class="detail-item">
+              <span class="detail-icon">📍</span>
+              <span>Global Logistics Hub, UAE</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">📞</span>
+              <span>+05 663 48840</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-icon">🌐</span>
+              <span>bestspeedcargo.com</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap scroll-reveal">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+              <span class="input-border"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required />
+              <span class="input-border"></span>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option>Export Services</option>
+                <option>Loading &amp; Unloading</option>
+                <option>Storage Solutions</option>
+                <option>Welding Services</option>
+                <option>Other</option>
+              </select>
+              <span class="input-border"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your cargo needs..." required></textarea>
+              <span class="input-border"></span>
+            </div>
+            <button type="submit" class="btn-submit">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loading" hidden>Sending...</span>
+              <span class="btn-done" hidden>Sent ✓</span>
+              <div class="btn-ripple"></div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="logo-mark">BSC</span>
+          <span>Best Speed Cargo</span>
+        </div>
+        <p>Fast. Reliable. Global Cargo Solutions. Delivering your goods safely, anywhere in the world.</p>
+        <div class="social-links">
+          <a href="https://wa.me/0566348840" target="_blank" aria-label="WhatsApp" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.858L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.727.977.994-3.634-.235-.374A9.818 9.818 0 1112 21.818z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="social-link">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Export Services</a></li>
+          <li><a href="#services">Loading &amp; Unloading</a></li>
+          <li><a href="#services">Storage Solutions</a></li>
+          <li><a href="#services">Welding Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="https://wa.me/0566348840" target="_blank">WhatsApp</a></li>
+          <li><span>+05 663 48840</span></li>
+          <li><span>UAE Operations</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Best Speed Cargo. All rights reserved.</span>
+      <span>Fast. Reliable. Global.</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/0566348840" target="_blank" class="float-wa" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.554 4.122 1.523 5.858L0 24l6.335-1.508A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.006-1.368l-.36-.214-3.727.977.994-3.634-.235-.374A9.818 9.818 0 1112 21.818z"/></svg>
+    <div class="float-wa-ripple"></div>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
